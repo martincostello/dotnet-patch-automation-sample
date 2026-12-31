@@ -26,7 +26,6 @@
     "@typescript-eslint/eslint-plugin": "8.77.0",
     "@typescript-eslint/parser": "8.77.0",
     "@vitest/eslint-plugin": "1.6.28",
-    "css-minimizer-webpack-plugin": "8.0.0",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "globals": "17.15.1",
